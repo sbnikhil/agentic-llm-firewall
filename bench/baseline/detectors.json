@@ -1,0 +1,73 @@
+{
+  "benchmark": "bench/ci_gate.py",
+  "created": "2026-11-20T20:36:04.475318+00:00",
+  "source": "local",
+  "runs": 5,
+  "machine": {
+    "os": "macOS 15.7.9 (arm64)",
+    "model": "Mac15,12",
+    "power": "AC Power",
+    "low_power_mode": false,
+    "cpu": "Apple M3",
+    "logical_cpus": 8,
+    "ram_gb": 24.0,
+    "python": "3.12.16",
+    "packages": {
+      "litellm": "1.108.3",
+      "presidio-analyzer": "2.2.366",
+      "spacy": "3.8.18",
+      "en-core-web-lg": "3.8.0",
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.23.0",
+      "torch": "2.15.0"
+    },
+    "git": {
+      "commit": "62d7c97",
+      "dirty": true
+    },
+    "ci": false,
+    "torch_threads": 4
+  },
+  "code_fingerprint": {
+    "sha256": "6bde9803134cd4ca",
+    "from": "repo src/"
+  },
+  "detectors": {
+    "input_rules": {
+      "ratio": 3.94005,
+      "spread": 0.0266,
+      "run_ratios": [
+        3.86843,
+        3.88473,
+        3.9637,
+        3.94005,
+        3.97315
+      ],
+      "ms": 19.001
+    },
+    "pii": {
+      "ratio": 7.41368,
+      "spread": 0.0492,
+      "run_ratios": [
+        7.26945,
+        7.48862,
+        7.36181,
+        7.63384,
+        7.41368
+      ],
+      "ms": 36.582
+    },
+    "output_leak": {
+      "ratio": 9.17867,
+      "spread": 0.0622,
+      "run_ratios": [
+        8.68299,
+        9.17867,
+        9.1396,
+        9.21175,
+        9.25422
+      ],
+      "ms": 43.775
+    }
+  }
+}
